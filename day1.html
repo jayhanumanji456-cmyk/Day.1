@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Day 1</title>
+</head>
+<body style="text-align:center; font-family:sans-serif">
+  <h1>Day 1 of 365 🚀</h1>
+  <p id="count">Tap the button</p>
+  <button onclick="add()">+1</button>
+  <script>
+    let n = 0;
+    function add() {
+      n++;
+      document.getElementById("count").textContent = "Count: " + n;
+    }
+  </script>
+</body>
+</html>
